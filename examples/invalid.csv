@@ -1,0 +1,4 @@
+id,amount,active,date,note
+one,12.50,true,2026-12-10,Invalid integer
+2,NaN,yes,2026-02-30,Invalid number boolean and date
+3,0,false,2026-12-11,Too many cells,extra

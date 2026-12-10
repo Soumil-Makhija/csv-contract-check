@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-contract-check"
+version = "0.1.0"
+description = "Validate CSV columns and scalar values against a strict JSON contract"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+csv-contract-check = "csv_contract_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

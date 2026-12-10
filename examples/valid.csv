@@ -1,0 +1,5 @@
+id,amount,active,date,note
+1,12.50,true,2026-12-10,"Includes a comma, safely quoted"
+2,-3e2,false,2024-02-29,
++3,+0.25,true,2026-12-11,"A note across
+two physical lines"
